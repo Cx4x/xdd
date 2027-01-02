@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-02 07:27:44,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2027-01-02 19:18:34,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 🔆央视频道🔆,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -24,8 +24,8 @@ CCTV-2,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-2/1.m3u
 CCTV-2,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227165/index.m3u8
 CCTV-3,http://107.150.60.122/live//cctv3hd.m3u8
 CCTV-3,http://204.12.221.218:8181/3m1080p/cctv3hd.m3u8
-CCTV-3,http://123.122.185.25:6688/rtp/239.3.1.172:8001
 CCTV-3,http://123.122.185.25:6688/rtp/239.3.1.193:8012
+CCTV-3,http://123.122.185.25:6688/rtp/239.3.1.172:8001
 CCTV-3,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226021
 CCTV-3,https://live.chinacert.cftest5.cn/mg/?id=624878271
 CCTV-3,https://4k.pl10000.top/3.m3u8
@@ -36,12 +36,12 @@ CCTV-3,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225713/index.m3u8?
 CCTV-3,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-3/1.m3u8
 CCTV-3,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227333/index.m3u8
 CCTV-3,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227215/index.m3u8#http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227402/index.m3u8#http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227427/index.m3u8
-CCTV-4,http://204.12.221.218:8181/3m1080p/cctv4hd.m3u8
-CCTV-4,http://38.75.136.137:98/gslb/dsdqbv/cctv4m.m3u8?auth=test20251009
 CCTV-4,http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
 CCTV-4,http://8.134.101.151/cctvnews.php?id=cctv4
-CCTV-4,http://38.75.136.137:98/gslb/dsdqpub/cctv4o.m3u8?auth=testpub
 CCTV-4,http://173.208.212.130:8181/1080p/cctv4hd.m3u8
+CCTV-4,http://204.12.221.218:8181/3m1080p/cctv4hd.m3u8
+CCTV-4,http://38.75.136.137:98/gslb/dsdqbv/cctv4m.m3u8?auth=test20251009
+CCTV-4,http://38.75.136.137:98/gslb/dsdqpub/cctv4o.m3u8?auth=testpub
 CCTV-4,http://38.75.136.137:98/gslb/dsdqbv/cctv4o.m3u8?auth=test20251009
 CCTV-4,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226428
 CCTV-4,http://z.b.bkpcp.top/m.php?id=CCTV-4国际
@@ -140,8 +140,8 @@ CCTV-11,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225739/index.m3u8
 CCTV-11,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-11/1.m3u8
 CCTV-11,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227171/index.m3u8
 CCTV-11,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226753/index.m3u8#http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227251/index.m3u8
-CCTV-12,http://home.amucn.net:8800/rtp/239.49.8.55:9822
 CCTV-12,http://123.122.185.25:6688/rtp/239.3.1.64:8124
+CCTV-12,http://home.amucn.net:8800/rtp/239.49.8.55:9822
 CCTV-12,http://php.jdshipin.com/TVOD/hljyd.php?id=3221225731
 CCTV-12,http://z.b.bkpcp.top/m.php?id=CCTV-12社会与法社会与法
 CCTV-12,https://live.chinacert.cftest5.cn/mg/?id=673168185
@@ -209,6 +209,7 @@ CCTV-17,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/-4000k-1080
 CCTV-17,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227188/index.m3u8
 CCTV-17,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226841/index.m3u8#http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226869/index.m3u8#http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227352/index.m3u8
 CCTV-4K,http://202.99.136.208:8188/rtp/239.253.92.219:6228
+CCTV-4K,http://14.145.187.72:4022/rtp/239.77.1.180:5146
 CCTV-4K,http://171.83.41.65:4022/rtp/239.69.1.12:9712
 CCTV-4K,http://ott.mobaibox.com/PLTV/3/224/3221228472/index.m3u8
 CCTV-4K,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227382/index.m3u8
@@ -257,9 +258,9 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 浙江卫视,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225928/index.m3u8?servicetype=1
 浙江卫视,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225731/index.m3u8?servicetype=1
 湖南卫视,https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视,http://173.208.234.146/live/hnws.m3u8
-湖南卫视,http://123.122.185.25:6688/rtp/239.3.1.132:8012
 湖南卫视,http://123.122.185.25:6688/rtp/239.3.1.112:3002
+湖南卫视,http://123.122.185.25:6688/rtp/239.3.1.132:8012
+湖南卫视,http://173.208.234.146/live/hnws.m3u8
 湖南卫视,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010058
 湖南卫视,http://z.b.bkpcp.top/m.php?id=hunws
 湖南卫视,http://j.x.bkpcp.top/jx/HUNANHD
@@ -458,8 +459,8 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 江西卫视,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225957/index.m3u8?servicetype=1
 江西卫视,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/jiangxistv/1.m3u8
 江西卫视,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227226/index.m3u8
-辽宁卫视,http://38.75.136.137:98/gslb/dsdqbv/lnwshd.m3u8?auth=test20251009
 辽宁卫视,http://123.122.185.25:6688/rtp/239.3.1.210:8056
+辽宁卫视,http://38.75.136.137:98/gslb/dsdqbv/lnwshd.m3u8?auth=test20251009
 辽宁卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226546
 辽宁卫视,http://z.b.bkpcp.top/m.php?id=lnws
 辽宁卫视,http://j.x.bkpcp.top/jx/LIAONHD
@@ -482,7 +483,6 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 黑龙江卫视,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225758/1/index.m3u8?fmt=ts2hls
 黑龙江卫视,http://php.jdshipin.com/TVOD/gsyd.php?id=9900000521
 内蒙古卫视,http://satellitepull.cnr.cn/live/wx32nmgws/playlist.m3u8
-内蒙古卫视,https://97.64.30.104/nmgws.m3u8
 内蒙古卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221225634
 内蒙古卫视,http://z.b.bkpcp.top/m.php?id=nmws
 内蒙古卫视,http://j.x.bkpcp.top/jx/NMGWS
@@ -525,11 +525,10 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 青海卫视,http://k.061899.xyz/m.php?id=qhws
 青海卫视,http://ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8
 青海卫视,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225705/index.m3u8?servicetype=1
-山东卫视,http://204.12.221.218:8181/3m1080p/sdwshd.m3u8
-山东卫视,http://173.208.212.130:8181/720p/sdwshd.m3u8
 山东卫视,http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
+山东卫视,http://173.208.212.130:8181/720p/sdwshd.m3u8
 山东卫视,http://173.208.212.130:8181/1080p/sdwshd.m3u8
-山东卫视,https://97.64.30.104/sdws.m3u8
+山东卫视,http://204.12.221.218:8181/3m1080p/sdwshd.m3u8
 山东卫视,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010066
 山东卫视,http://z.b.bkpcp.top/m.php?id=sdws
 山东卫视,http://j.x.bkpcp.top/jx/SHANDHD
@@ -561,10 +560,10 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 陕西卫视,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225754/index.m3u8?servicetype=1
 陕西卫视,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227216/index.m3u8
 陕西卫视,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225688/1/index.m3u8?fmt=ts2hls
-四川卫视,http://204.12.221.218:8181/3m1080p/scwshd.m3u8
-四川卫视,http://sagrad.org:8181/3m1080p/scwshd.m3u8
-四川卫视,http://38.75.136.137:98/gslb/dsdqbv/scwshd.m3u8?auth=test20251009
 四川卫视,http://173.208.212.130:8181/1080p/scwshd.m3u8
+四川卫视,http://204.12.221.218:8181/3m1080p/scwshd.m3u8
+四川卫视,http://38.75.136.137:98/gslb/dsdqbv/scwshd.m3u8?auth=test20251009
+四川卫视,http://sagrad.org:8181/3m1080p/scwshd.m3u8
 四川卫视,http://173.208.212.130:8181/720p/scwshd.m3u8
 四川卫视,http://167.88.62.43:64019/0.ts
 四川卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226338
@@ -588,8 +587,8 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 三沙卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001185/index.m3u8
 三沙卫视,http://[2409:8087:3428:20:500::100f]:6610/PLTV/88888888/224/3221227172/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 三沙卫视,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221227172/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
-天津卫视,http://204.12.221.218:8181/3m1080p/tjwshd.m3u8
 天津卫视,http://38.75.136.137:98/gslb/dsdqbv/tjwshd.m3u8?auth=test20251009
+天津卫视,http://204.12.221.218:8181/3m1080p/tjwshd.m3u8
 天津卫视,http://123.122.185.25:6688/rtp/239.3.1.141:1234
 天津卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226459
 天津卫视,http://j.x.bkpcp.top/jx/TIANJHD
@@ -946,7 +945,10 @@ CCTV-8K,http://2099.tv12.xyz/6_1764915799815.m3u8
 埋堆堆26,https://live.iill.top/huya/23734211
 
 🔆高清频道🔆,#genre#
+CCTV央视台球,http://183.165.36.152:4022/rtp/238.1.79.59:4608
 CCTV央视台球,http://111.227.202.12:4022/rtp/239.254.201.171:7176
+CCTV央视台球,http://171.83.41.65:4022/rtp/239.69.1.98:10224
+CCTV央视台球,http://14.145.187.72:4022/rtp/239.253.43.11:5146
 CCTV央视台球,http://ott.mobaibox.com/PLTV/3/224/3221228683/index.m3u8
 CCTV央视台球,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226156/1/index.m3u8?fmt=ts2hls
 CCTV央视台球,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226117/1/index.m3u8?fmt=ts2hls
@@ -957,8 +959,8 @@ CCTV央视台球,https://epg.pw/stream/ca9c1cd4b97fb824cedd7fedfd0c7a950afdd7f00
 CCTV央视台球,http://www.xiaomo520.cn:4020/udp/239.252.219.80:5140
 CCTV央视台球,http://[2409:8087:7001:20:2::3]/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8
 CCTV央视台球,https://hls-gateway.vpstv.net/streams/708855.m3u8
-CCTV高尔夫网球,http://117.9.44.54:8188/rtp/225.1.2.169:5002
 CCTV高尔夫网球,http://117.8.142.28:8834/rtp/225.1.2.169:5002
+CCTV高尔夫网球,http://117.9.44.54:8188/rtp/225.1.2.169:5002
 CCTV高尔夫网球,http://118.79.113.114:6000/rtp/226.0.2.217:9648
 CCTV高尔夫网球,http://171.83.41.65:4022/rtp/239.69.1.83:10138
 CCTV高尔夫网球,http://111.122.65.130:4000/rtp/238.255.2.223:5999
@@ -987,7 +989,10 @@ CCTV第一剧场,http://www.xiaomo520.cn:4020/udp/239.252.219.86:5140
 CCTV第一剧场,https://stream1.freetv.fun/cctvdi-yi-ju-chang-28.m3u8
 CCTV第一剧场,https://stream1.freetv.fun/cctvdi-yi-ju-chang-7.m3u8
 CCTV第一剧场,http://2099.tv12.xyz/489_1764073959999.m3u8
+CCTV风云剧场,http://117.8.142.28:8834/rtp/225.1.2.174:5002
+CCTV风云剧场,http://202.99.136.208:8188/rtp/239.253.93.251:6429
 CCTV风云剧场,http://60.4.28.38:8077/rtp/239.253.93.251:6429
+CCTV风云剧场,http://183.165.36.152:4022/rtp/238.1.79.62:4632
 CCTV风云剧场,http://ott.mobaibox.com/PLTV/3/224/3221228662/index.m3u8
 CCTV风云剧场,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226107/1/index.m3u8?fmt=ts2hls
 CCTV风云剧场,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225700/1/index.m3u8?fmt=ts2hls
@@ -999,7 +1004,6 @@ CCTV风云剧场,http://2099.tv12.xyz/494_1764130928051.m3u8
 CCTV风云剧场,http://2099.tv12.xyz/494_1764160385192.m3u8
 CCTV风云剧场,http://2099.tv12.xyz/494_1764174025710.m3u8
 CCTV怀旧剧场,http://60.4.28.38:8077/rtp/239.253.93.252:6430
-CCTV怀旧剧场,http://117.8.142.28:8834/rtp/225.1.2.173:5002
 CCTV怀旧剧场,http://ott.mobaibox.com/PLTV/3/224/3221228671/index.m3u8
 CCTV怀旧剧场,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226097/1/index.m3u8?fmt=ts2hls
 CCTV怀旧剧场,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225765/1/index.m3u8?fmt=ts2hls
@@ -1021,7 +1025,6 @@ CCTV风云足球,https://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec973
 CCTV风云足球,http://[2409:8087:7001:20:2::3]/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
 CCTV风云足球,https://live.goodiptv.club/api/yqgd.php?id=fyzq
 CCTV兵器科技,http://117.9.44.54:8188/rtp/225.1.2.166:5002
-CCTV兵器科技,http://117.8.142.28:8834/rtp/225.1.2.166:5002
 CCTV兵器科技,http://ott.mobaibox.com/PLTV/3/224/3221228686/index.m3u8
 CCTV兵器科技,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226111/1/index.m3u8?fmt=ts2hls
 CCTV兵器科技,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225676/1/index.m3u8?fmt=ts2hls
@@ -1043,11 +1046,12 @@ CCTV世界地理,http://[2409:8087:7001:20:2::3]/dbiptv.sn.chinamobile.com/PLTV/
 CCTV世界地理,https://hls-gateway.vpstv.net/streams/708852.m3u8
 CCTV世界地理,http://iptv.666230.xyz/iptv/jsyd.php/G_SHIJIEDL-CQ
 CCTV世界地理,http://2099.tv12.xyz/509_1764073959999.m3u8
-CCTV女性时尚,http://60.4.28.38:8077/rtp/239.253.92.144:6114
 CCTV女性时尚,http://117.8.142.28:8834/rtp/225.1.2.172:5002
+CCTV女性时尚,http://60.4.28.38:8077/rtp/239.253.92.144:6114
+CCTV女性时尚,http://14.221.177.26:4022/rtp/239.253.43.8:5146
 CCTV女性时尚,http://118.79.113.114:6000/rtp/226.0.2.226:9720
-CCTV女性时尚,http://111.122.65.130:4000/rtp/238.255.2.27:5999
 CCTV女性时尚,http://117.9.45.2:4022/rtp/225.1.2.172:5002
+CCTV女性时尚,http://111.122.65.130:4000/rtp/238.255.2.27:5999
 CCTV女性时尚,http://ott.mobaibox.com/PLTV/3/224/3221228674/index.m3u8
 CCTV女性时尚,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226104/1/index.m3u8?fmt=ts2hls
 CCTV女性时尚,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225699/1/index.m3u8?fmt=ts2hls
@@ -1058,8 +1062,9 @@ CCTV女性时尚,http://2099.tv12.xyz/503_1764130928051.m3u8
 CCTV女性时尚,http://2099.tv12.xyz/503_1764160385192.m3u8
 CCTV女性时尚,http://2099.tv12.xyz/503_1764174025710.m3u8
 CCTV女性时尚,http://2099.tv12.xyz/503_1764217198745.m3u8
-CCTV风云音乐,http://117.9.44.54:8188/rtp/225.1.2.176:5002
 CCTV风云音乐,http://330459.xyz:8188/rtp/225.1.2.176:5002
+CCTV风云音乐,http://117.9.44.54:8188/rtp/225.1.2.176:5002
+CCTV风云音乐,http://202.99.136.208:8188/rtp/239.253.93.253:6431
 CCTV风云音乐,http://ott.mobaibox.com/PLTV/3/224/3221228665/index.m3u8
 CCTV风云音乐,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226083/1/index.m3u8?fmt=ts2hls
 CCTV风云音乐,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225698/1/index.m3u8?fmt=ts2hls
@@ -1081,8 +1086,8 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 央视台球,http://[2409:8087:7001:20:2::3]/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8
 央视台球,https://hls-gateway.vpstv.net/streams/708855.m3u8
 电视指南,http://117.9.44.54:8188/rtp/225.1.2.167:5002
-电视指南,http://60.4.28.38:8077/rtp/239.253.93.249:6427
 电视指南,http://117.8.142.28:8834/rtp/225.1.2.167:5002
+电视指南,http://60.4.28.38:8077/rtp/239.253.93.249:6427
 电视指南,http://118.79.113.114:6000/rtp/226.0.2.218:9656
 电视指南,http://111.227.202.12:4022/rtp/239.254.201.217:7250
 电视指南,http://ott.mobaibox.com/PLTV/3/224/3221228689/index.m3u8
@@ -1115,6 +1120,7 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 女性时尚,http://2099.tv12.xyz/503_1764160385192.m3u8
 女性时尚,http://2099.tv12.xyz/503_1764174025710.m3u8
 女性时尚,http://2099.tv12.xyz/503_1764217198745.m3u8
+卫生健康,http://14.145.187.72:4022/rtp/239.77.0.212:5146
 卫生健康,http://php.jdshipin.com/TVOD/iptv.php?id=wsjk
 卫生健康,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227516/index.m3u8
 卫生健康,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227146/index.m3u8
@@ -1219,12 +1225,13 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 中学生,http://gslbmgsplive.miguvideo.com/migu/kailu/20210415/cctvzhongxuesheng/51/index.m3u8?msisdn=20251110140030b7626fea56a44872bf7cbcbd151e8e27&mdspid=&spid=699004&netType=0&sid=5910019355&pid=2028597139&timestamp=20251110140030&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=708869532&ParentNodeID=-99&assertID=5910019355&client_ip=106.13.250.83&SecurityKey=20251110140030&promotionId=&mvid=5900002149&mcid=500020&playurlVersion=WX-A1-8.10.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=bb0151517c06403fa91289433413b4a0&ddCalcu=0babe401b18350114531374c9086241093af
 中学生,http://gslbmgsplive.miguvideo.com/migu/kailu/20210415/cctvzhongxuesheng/51/index.m3u8?msisdn=202511101200327c4810c7fb274744972bebb80b33f653&mdspid=&spid=699004&netType=0&sid=5910019355&pid=2028597139&timestamp=20251110120032&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=708869532&ParentNodeID=-99&assertID=5910019355&client_ip=106.13.250.88&SecurityKey=20251110120032&promotionId=&mvid=5900002149&mcid=500020&playurlVersion=WX-A1-8.10.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=a27e8d0edec4941f8f92ab28b0dac25f&ddCalcu=fa52e271ce8a80dd00be8d2ebca42994f18f
 求索频道,http://171.213.237.218:8188/udp/239.93.42.24:5140
-都市剧场,http://204.12.221.218:8181/3m1080p/dsjchd.m3u8
 都市剧场,http://173.208.212.130:8181/720p/dsjchd.m3u8
 都市剧场,http://38.75.136.137:98/gslb/dsdqbv/dsjchd.m3u8?auth=test20251009
+都市剧场,http://204.12.221.218:8181/3m1080p/dsjchd.m3u8
 都市剧场,http://117.9.44.54:8188/rtp/225.1.1.146:5002
 都市剧场,http://27.223.9.202:4001/rtp/239.253.254.98:8000
 都市剧场,http://shangkeyou.9966.org:4001/rtp/239.253.254.98:8000
+都市剧场,http://183.184.44.247:8001/rtp/226.0.2.81:8560
 都市剧场,http://39.77.161.195:4002/rtp/239.253.254.98:8000
 都市剧场,http://3501776.xyz:35455/itv/5000000011000031111.m3u8?cdn=bestzb
 都市剧场,http://shyd.695847.xyz/cms001/ch00000090990000001203/index.m3u8?IAS
@@ -1238,9 +1245,10 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 都市剧场,http://2099.tv12.xyz/724_1763469105640.m3u8
 游戏风云,http://27.223.9.202:4001/rtp/239.253.254.95:8000
 游戏风云,http://1.192.243.95:8188/rtp/239.16.20.112:11120
+游戏风云,http://183.165.36.152:4022/rtp/238.1.78.81:6520
 游戏风云,http://111.227.202.12:4022/rtp/239.254.201.163:6354
-游戏风云,http://39.77.156.13:4002/rtp/239.253.254.95:8000
 游戏风云,http://118.79.7.3:6000/rtp/226.0.2.78:8536
+游戏风云,http://39.77.156.13:4002/rtp/239.253.254.95:8000
 游戏风云,http://39.77.161.195:4002/rtp/239.253.254.95:8000
 游戏风云,http://php.jdshipin.com/itv6.php?cid=bestzb&id=5000000011000031114
 游戏风云,http://z.b.bkpcp.top/m.php?id=yxfy
@@ -1255,12 +1263,13 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 生活时尚,http://117.9.44.54:8188/rtp/225.1.1.143:5002
 生活时尚,http://117.8.142.28:8834/rtp/225.1.1.143:5002
 生活时尚,http://27.223.9.202:4001/rtp/239.253.254.99:8000
-生活时尚,http://1.192.243.95:8188/rtp/239.16.20.114:11140
+生活时尚,http://183.184.44.247:8001/rtp/226.0.2.84:8584
 生活时尚,http://118.79.113.114:6000/rtp/226.0.2.84:8584
 生活时尚,http://117.9.45.2:4022/rtp/225.1.1.143:5002
-生活时尚,http://111.227.202.12:4022/rtp/239.254.201.166:6359
+生活时尚,http://183.165.36.152:4022/rtp/238.1.78.155:7112
+生活时尚,http://1.192.243.95:8188/rtp/239.16.20.114:11140
 生活时尚,http://118.79.7.3:6000/rtp/226.0.2.84:8584
-生活时尚,http://39.77.161.195:4002/rtp/239.253.254.99:8000
+生活时尚,http://111.227.202.12:4022/rtp/239.254.201.166:6359
 生活时尚,http://shyd.695847.xyz/cms001/ch00000090990000001199/index.m3u8?IAS
 生活时尚,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226570/index.m3u8
 生活时尚,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226207/1/index.m3u8?fmt=ts2hls
@@ -1306,8 +1315,8 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 茶频道,http://2099.tv12.xyz/476_1764174025710.m3u8
 快乐垂钓,http://220.169.100.41:10087/udp/239.76.246.5:1234
 快乐垂钓,http://220.169.109.72:802/udp/239.76.253.5:9000
-快乐垂钓,http://220.169.109.72:802/udp/239.76.246.5:1234
 快乐垂钓,http://39.77.161.195:4002/rtp/239.253.254.144:8000
+快乐垂钓,http://220.169.109.72:802/udp/239.76.246.5:1234
 快乐垂钓,http://php.jdshipin.com/itv6.php?cid=bestzb&id=5000000011000031206
 快乐垂钓,http://shyd.695847.xyz/cms001/ch00000090990000001235/index.m3u8?IAS
 快乐垂钓,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226670/index.m3u8
@@ -1324,11 +1333,11 @@ CCTV风云音乐,http://2099.tv12.xyz/495_1764174025710.m3u8
 法制天地,http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227176/index.m3u8
 动漫秀场,http://117.9.44.54:8188/rtp/225.1.1.134:5002
 动漫秀场,http://27.223.9.202:4001/rtp/239.253.254.115:8000
-动漫秀场,http://117.8.142.28:8834/rtp/225.1.1.134:5002
-动漫秀场,http://1.192.243.95:8188/rtp/239.16.20.40:10400
 动漫秀场,http://118.79.113.114:6000/rtp/226.0.2.183:9376
-动漫秀场,http://111.227.202.12:4022/rtp/239.254.201.165:6358
 动漫秀场,http://117.9.45.2:4022/rtp/225.1.1.134:5002
+动漫秀场,http://1.192.243.95:8188/rtp/239.16.20.40:10400
+动漫秀场,http://183.165.36.152:4022/rtp/238.1.78.154:7104
+动漫秀场,http://111.227.202.12:4022/rtp/239.254.201.165:6358
 动漫秀场,http://118.79.7.3:6000/rtp/226.0.2.183:9376
 动漫秀场,http://39.77.156.13:4002/rtp/239.253.254.115:8000
 动漫秀场,http://39.77.161.195:4002/rtp/239.253.254.115:8000
